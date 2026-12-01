@@ -10,7 +10,7 @@ from sklearn.metrics import silhouette_score, davies_bouldin_score, calinski_har
 import numpy as np
 
 # 1 load data
-df = pd.read_csv("survey_responses_24_09.csv")
+df = pd.read_csv("syntheic_survey_responses.csv")
 texts = df["ruclearnex"].dropna().astype(str).tolist()
 texts = [text.strip() for text in texts if text.strip()]  # basic cleanup
 
