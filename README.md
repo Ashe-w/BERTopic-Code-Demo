@@ -8,5 +8,5 @@ This repository contains the code used to perform topic modeling on open-ended s
 
 *analyze-best.py*: This file contains the code for analyzing the results of the model with optimal parameters, including using OpenAI for representation and visualizing the identified topics. 
 
-
+*synthetic_survey_responses.csv*: This file contains 735 synthetic survey responses generated for the question "What experiences have been most meaningful to you during your college experience?".
 
